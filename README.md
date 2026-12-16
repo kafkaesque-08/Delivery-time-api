@@ -1,3 +1,7 @@
+# Live link
+
+https://delivery-time-api-ukw4.onrender.com/
+
 # Delivery Time Predictor
 
 Predicts food-delivery time (minutes) from order, courier and weather details.
@@ -54,11 +58,6 @@ python train.py                              # model must exist before building
 docker build -t delivery-time-api .
 docker run -p 8000:8000 delivery-time-api
 ```
-
-## Deploy (free options)
-- **Render:** New Web Service -> connect GitHub repo -> Runtime: Docker. Reads $PORT automatically.
-- **Google Cloud Run:** `gcloud run deploy delivery-api --source . --allow-unauthenticated`
-- **Hugging Face Spaces:** create a Docker Space and set `app_port` to 8000 in the Space README header.
 
 ## Limitations
 - Vehicle speeds (15/25/30 km/h) are assumptions, not learned from data.
