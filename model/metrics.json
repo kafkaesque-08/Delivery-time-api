@@ -1,0 +1,16 @@
+{
+  "time_split": {
+    "train_rows": 6639,
+    "test_rows": 1361,
+    "test_period_starts": "2025-08-01",
+    "mae": 2.811,
+    "rmse": 4.526,
+    "r2": 0.783,
+    "baseline_mae": 7.506,
+    "p90_abs_error": 5.464,
+    "improvement_vs_baseline_pct": 62.5
+  },
+  "cv_5fold_mae_mean": 3.191,
+  "cv_5fold_mae_std": 0.106,
+  "trained_on_rows": 8000
+}
