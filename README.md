@@ -1,6 +1,6 @@
 # Live link
 
-https://delivery-time-api-ukw4.onrender.com/
+https://delivery-time-api-ukw4.onrender.com/docs
 
 # Delivery Time Predictor
 
