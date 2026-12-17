@@ -5,7 +5,7 @@ https://delivery-time-api-ukw4.onrender.com/docs
 # Delivery Time Predictor
 
 Predicts food-delivery time (minutes) from order, courier and weather details.
-Served as a REST API with **FastAPI**, containerised with **Docker**.
+Served as a REST API with **FastAPI**, containerised with **Docker** and deplyed on **render**
 
 ## Results (8,000 orders, Mar–Aug 2025)
 
